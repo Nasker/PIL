@@ -26,6 +26,7 @@ The logo is the `R'T-P` monogram, where:
 | `*-color.*` | Color version, transparent background | general use |
 | `*-whitebg.png` | Color on a white background | documents, cards |
 | `*-mono.*` | All black, transparent background | silkscreen, engraving, single-color |
+| `*-outline.*` | Black outlines only, interiors transparent (`.dxf` too for the mark) | engraving, PCB silkscreen, cutters |
 
 Formats: PNG (RGBA, transparent background; `@2x`/`@3x`), SVG and PDF with text converted to outlines (no font dependencies).
 
