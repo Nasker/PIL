@@ -1,35 +1,35 @@
 # Rockin' Tech-Projects
 
-![Logo Rockin' Tech-Projects](Logo/exports/rtp-full-color-whitebg.png)
+![Rockin' Tech-Projects logo](Logo/exports/rtp-full-color-whitebg.png)
 
-Identidade visual da label/brand **Rockin' Tech-Projects**.
+Visual identity for the **Rockin' Tech-Projects** label.
 
-O logo é composto pelo monograma `R'T-P`, onde:
+The logo is the `R'T-P` monogram, where:
 
-- o apóstrofo é uma **guitar pick** (o lado *Rockin'/música*);
-- o hífen é uma **onda de sinal** — um ciclo senoidal que vira um ciclo de onda quadrada (o lado *Tech*);
-- as letras são brancas com contorno pesado em preto.
+- the apostrophe is a **guitar pick** (the *Rockin'*/music side);
+- the hyphen is a **signal wave** — one sine cycle turning into one square-wave cycle (the *Tech* side);
+- the letters are white with a heavy black outline.
 
-## Arquivos
+## Files
 
-### Editável
+### Editable
 
-- `Logo/RTP-logo.vectorcraft` — arquivo fonte (VectorCraft). `Logo/RTP-logo-draft*.vectorcraft` são os rascunhos de cada iteração.
+- `Logo/RTP-logo.vectorcraft` — source file (VectorCraft). `Logo/RTP-logo-draft*.vectorcraft` are the drafts from each iteration.
 
-### Exportações (`Logo/exports/`)
+### Exports (`Logo/exports/`)
 
-| Nome | Conteúdo | Uso |
+| Name | Contents | Use |
 | --- | --- | --- |
-| `rtp-full-*` | Marca + texto "Rockin' Tech-Projects" | banners, sites, material impresso |
-| `rtp-mark-*` | Só o monograma R'T-P | espaços curtos, embalagem, box |
-| `rtp-icon-*` | Só a pick + a onda | favicon, badge, silkscreen de PCB |
-| `*-color.*` | Versão em cor, fundo transparente | uso geral |
-| `*-whitebg.png` | Cor sobre fundo branco | documentos, cards |
-| `*-mono.*` | Tudo em preto, fundo transparente | silkscreen, gravação, 1 cor |
+| `rtp-full-*` | Mark + "Rockin' Tech-Projects" wordmark | banners, websites, print |
+| `rtp-mark-*` | R'T-P monogram only | tight spaces, packaging, box art |
+| `rtp-icon-*` | Pick + wave only | favicon, badge, PCB silkscreen |
+| `*-color.*` | Color version, transparent background | general use |
+| `*-whitebg.png` | Color on a white background | documents, cards |
+| `*-mono.*` | All black, transparent background | silkscreen, engraving, single-color |
 
-Formatos: PNG (RGBA, fundo transparente; `@2x`/`@3x`), SVG com textos em outline (sem dependência de fontes) e PDF com textos em outline.
+Formats: PNG (RGBA, transparent background; `@2x`/`@3x`), SVG and PDF with text converted to outlines (no font dependencies).
 
-## Convenções
+## Conventions
 
-- Fonte das letras: desenho próprio (serifa pontiaguda), sem dependência de fonte externa nas saídas — SVG/PDF exportados com texto em outline.
-- Guias de alinhamento no arquivo: baseline `y=355.938`, roofline `y=82.836`, centro `x=650`.
+- Letterforms: custom-drawn pointed serifs, no external font needed in the outputs — SVG/PDF are exported with text as outlines.
+- Alignment guides in the source file: baseline `y=355.938`, roofline `y=82.836`, center axis `x=650`.
